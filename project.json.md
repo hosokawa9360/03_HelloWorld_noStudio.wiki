@@ -1,1 +1,20 @@
-### project.json
+### project.json  
+
+{  
+    "project_type": "javascript",  
+
+    "debugMode" : 1,  
+    "showFPS" : true,  
+    "frameRate" : 60,  
+    "noCache" : false,  
+    "id" : "gameCanvas",  
+    "renderMode" : 0,  
+    "engineDir":"frameworks/cocos2d-html5",  
+  
+    "modules" : ["cocos2d", "cocostudio"],  
+  
+    "jsList" : [  
+        "src/resource.js",  
+        "src/app.js"  
+    ]  
+}  
