@@ -40,6 +40,7 @@
                 }
             })();
         </script>
+<span style="color:red">//Cocos2d-xを起動するために、起動ファイルを読み込んでいます。</span>
         <script src="frameworks/cocos2d-html5/CCBoot.js"></script>
         <script cocos src="main.js"></script>
         </body>
